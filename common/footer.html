@@ -5,7 +5,7 @@
           <!-- 하드코딩, 매핑x -->
           <h3 class="footer-nav-item">Prologue</h3>
           <div class="footer-col">
-            <a class="footer-col-item" href="./main.html">Prologue</a>
+            <a class="footer-col-item" href="./main.html">외부풍경</a>
             <a class="footer-col-item" href="./directions.html">오시는길</a>
             <!-- 주변 관광지 / 숙소 배치도: enabled 시 header-footer-mapper.js가 동적 추가 -->
           </div>
@@ -36,11 +36,14 @@
         <a href="./index.html" class="footer-logo-link" aria-label="홈으로">
           <img class="footer-logo" data-footer-logo loading="lazy" alt="" src="" />
         </a>
-        <!-- data-* 속성 : data-footer-rural-stay-mark-wrap (customFields.footer.ruralStayMark 가 있을 때만 노출, 기본 숨김)
+        <!-- data-* 속성 : data-footer-rural-stay-mark-wrap (customFields.footer.ruralStayMarks (최대 세 장, 단일 ruralStayMark 호환)가 있을 때만 노출, 기본 숨김)
              data-footer-rural-stay-mark : 농어촌민박사업자 이미지 (표시마크 + 신고번호, alt = description) -->
         <div class="footer-rural-stay-mark-wrap" data-footer-rural-stay-mark-wrap style="display: none;">
           <img class="footer-rural-stay-mark" src="" alt="농어촌민박사업자" data-footer-rural-stay-mark />
+            <img class="footer-rural-stay-mark" src="" alt="농어촌민박사업자" data-footer-rural-stay-mark />
+            <img class="footer-rural-stay-mark" src="" alt="농어촌민박사업자" data-footer-rural-stay-mark />
         </div>
+        <a href="#" target="_blank" rel="noopener noreferrer" data-footer-calendar-link style="display: none;">실시간 달력</a>
         <div class="footer-contact">
           <div class="footer-contact-detail">
             <b class="footer-phone" data-footer-phone></b>
